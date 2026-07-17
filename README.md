@@ -1,36 +1,231 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🌦️ WeatherHub
 
-## Getting Started
+A modern, responsive weather dashboard built with **Next.js**, **TypeScript**, and **Tailwind CSS**. WeatherHub provides real-time weather information, hourly and 5-day forecasts, air quality data, and a clean, animated user interface.
 
-First, run the development server:
+> **Live Demo:** https://your-vercel-url.vercel.app
+> **GitHub Repository:** https://github.com/your-username/weatherhub
+
+---
+
+## ✨ Features
+
+* 🌍 Search weather by city
+* 📍 Automatic current location detection
+* 🌡️ Real-time weather information
+* ⏰ 24-hour forecast
+* 📅 5-day weather forecast
+* 🌬️ Air Quality Index (AQI)
+* 💧 Weather highlights
+
+  * Humidity
+  * Wind Speed
+  * Pressure
+  * Visibility
+  * Feels Like Temperature
+  * Cloud Coverage
+* 🌅 Sunrise & Sunset information
+* ⭐ Favorite Cities
+* 🎨 Dynamic weather-based backgrounds
+* ✨ Smooth animations with Framer Motion
+* 📱 Fully responsive design
+* ⚡ Fast performance with Next.js
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+
+* Next.js
+* React
+* TypeScript
+* Tailwind CSS
+
+### Libraries
+
+* Axios
+* Framer Motion
+* Lucide React
+
+### API
+
+* OpenWeather API
+
+---
+
+## 📸 Screenshots
+
+### Home Dashboard
+
+> Add screenshot here
+
+```
+public/screenshots/home.png
+```
+
+---
+
+### Weather Details
+
+> Add screenshot here
+
+```
+public/screenshots/details.png
+```
+
+---
+
+### Mobile View
+
+> Add screenshot here
+
+```
+public/screenshots/mobile.png
+```
+
+---
+
+## 🚀 Getting Started
+
+### Clone the repository
+
+```bash
+git clone https://github.com/your-username/weatherhub.git
+```
+
+### Navigate into the project
+
+```bash
+cd weatherhub
+```
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Create an environment file
+
+Create a file named:
+
+```
+.env.local
+```
+
+Add your OpenWeather API key:
+
+```env
+NEXT_PUBLIC_OPENWEATHER_API_KEY=YOUR_API_KEY
+```
+
+### Run the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Visit:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 📂 Project Structure
 
-To learn more about Next.js, take a look at the following resources:
+```
+weatherhub
+│
+├── app
+│   ├── page.tsx
+│   ├── layout.tsx
+│   └── globals.css
+│
+├── components
+│   ├── AirQuality.tsx
+│   ├── FavoriteCities.tsx
+│   ├── Forecast.tsx
+│   ├── Highlights.tsx
+│   ├── HourlyForecast.tsx
+│   ├── Loader.tsx
+│   ├── Navbar.tsx
+│   ├── SearchBar.tsx
+│   ├── SunCard.tsx
+│   └── WeatherCard.tsx
+│
+├── hooks
+│   ├── useFavorites.ts
+│   └── useWeather.ts
+│
+├── lib
+│   └── weather.ts
+│
+├── types
+│   └── weather.ts
+│
+├── utils
+│   └── weatherBackground.ts
+│
+├── public
+│
+├── .env.local
+├── package.json
+├── tsconfig.json
+└── README.md
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🌐 API Reference
 
-## Deploy on Vercel
+This project uses the **OpenWeather API** for:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+* Current Weather
+* 5-Day Forecast
+* Air Quality Index (AQI)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Get your free API key from:
+
+https://openweathermap.org/api
+
+---
+
+## 🎯 Future Improvements
+
+* Dark / Light Mode
+* Weather Maps
+* PWA Support
+* Multi-language Support
+* Weather Alerts
+* Temperature Charts
+* Unit Conversion (°C / °F)
+
+---
+
+## 🤝 Contributing
+
+Contributions, issues, and feature requests are welcome.
+
+If you'd like to improve this project, feel free to fork the repository and submit a pull request.
+
+---
+
+## 📄 License
+
+This project is licensed under the **MIT License**.
+
+---
+
+## 👨‍💻 Author
+
+**Your Name**
+
+GitHub: https://github.com/hasan1470
+
+Portfolio: https://gocloudex.com
+
+---
+
+⭐ If you found this project helpful, consider giving it a **Star** on GitHub!
